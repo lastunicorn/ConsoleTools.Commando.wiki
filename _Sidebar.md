@@ -7,4 +7,8 @@
 
 # Internal Structure
 - [Internal Structure](Internal-Structure)
-- [Command Parser](Command-Parser)
+  - [Command Parser](Command-Parser)
+  - [Command Request Model](Command-Request-Model)
+  - [Command Router](Command-Router)
+  - [Command Metadata Model](Command-Metadata-Model)
+  - [Command Model](Command-Model)
