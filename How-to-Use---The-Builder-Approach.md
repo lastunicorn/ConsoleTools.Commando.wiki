@@ -1,5 +1,3 @@
-# How to use? (Builder Approach)
-
 Commando offers support for three dependency injection frameworks:
 
 - [Autofac](https://autofac.org/)
