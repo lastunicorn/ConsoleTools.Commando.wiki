@@ -6,4 +6,4 @@
 - [How to Create a Setup Component](How-to-Create-a-Setup-Component)
 
 # Internal Structure
-- [Internal Structure](internal-structure)
+- [Internal Structure](Internal Structure)
