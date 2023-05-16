@@ -1,5 +1,3 @@
-# How to use?
-
 Commando offers two approaches for the setup process:
 
 1. Builder Approach (starting with version 2.0.0)
