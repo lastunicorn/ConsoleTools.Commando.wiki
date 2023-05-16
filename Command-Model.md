@@ -1,5 +1,3 @@
-# A Parallel to other UI frameworks
-
 A Command class is the equivalent of:
 
 - a Page class from ASP.NET Razor Pages;
