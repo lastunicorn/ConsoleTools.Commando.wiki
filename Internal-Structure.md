@@ -1,5 +1,3 @@
-# Commando - Internal Structure
-
 Commando is a framework developed with the purpose of easily parsing and executing commands in a console application.
 
 ## Execution Steps
