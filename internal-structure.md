@@ -132,4 +132,4 @@ public class DummyCommand : ICommand
 
 For more details about the command:
 
-- [How to Create a New Command](how-to-create-new-command.md)
+- [How to Create a New Command](how-to-create-new-command)
