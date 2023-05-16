@@ -7,3 +7,4 @@
 
 # Internal Structure
 - [Internal Structure](Internal-Structure)
+- [Command Parser](Command-Parser)
