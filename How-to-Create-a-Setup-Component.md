@@ -1,5 +1,3 @@
-# How to Create a Setup Component?
-
 As an example you may look into the existing startup components:
 
 - `ConsoleTools.Commando.Autofac.DependencyInjection`
