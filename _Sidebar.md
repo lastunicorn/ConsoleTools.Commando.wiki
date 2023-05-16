@@ -1,9 +1,9 @@
 # How To
-- [How to Use](how-to-use)
-  - [Builder Approach](how-to-use-builder-approach)
-  - [Dependency Injection Approach](how-to-use-di-approach)
-- [How to Create a New Command](how-to-create-new-command)
-- [How to Create a Setup Component](how-to-create-setup-component)
+- [How to Use](How-to-Use)
+  - [Builder Approach](How-to-Use---The-Builder-Approach)
+  - [Dependency Injection Approach](How-to-Use---The-Dependency-Injection-Approach)
+- [How to Create a New Command](How-to-Create-New-Command)
+- [How to Create a Setup Component](How-to-Create-a-Setup-Component)
 
 # Internal Structure
 - [Internal Structure](internal-structure)
