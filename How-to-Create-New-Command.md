@@ -1,5 +1,3 @@
-# How to create a new command?
-
 1. **Implement `ICommand`** - A Command must implement the `ICommand` interface.
 2. **Add a class attribute** - A class attribute may be used to add more configuration values.
 3. **Add command parameters** - Add properties which will be populated with the values provided by the user.
