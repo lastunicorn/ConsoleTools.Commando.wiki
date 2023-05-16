@@ -20,7 +20,7 @@ This approach is still using dependency injection and instantiates all the objec
 
 For more details, please refer to this page:
 
-- [How to Use - Builder Approach](how-to-use-builder-approach.md)
+- [How to Use - Builder Approach](how-to-use-builder-approach)
 
 ## 2) Dependency Injection Approach (before v2.0.0)
 
@@ -40,4 +40,4 @@ In this approach you must do the following steps:
 
 For more details, please refer to this page:
 
-- [How to Use - Dependency Injection Approach](how-to-use-di-approach.md)
+- [How to Use - Dependency Injection Approach](how-to-use-di-approach)
