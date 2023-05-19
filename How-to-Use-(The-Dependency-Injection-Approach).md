@@ -8,7 +8,7 @@ Regardless of the one you choose, the approach is similar. Read ahead.
 
 ## With Autofac
 
-1. Include `ConsoleTools.Commando.DependencyInjection.Autofac` nuget package.
+1. Include `ConsoleTools.Commando.Setup.Autofac` nuget package.
 
    It will automatically include the packages:
 
@@ -47,7 +47,7 @@ Regardless of the one you choose, the approach is similar. Read ahead.
 
 ## With Ninject
 
-1. Include `ConsoleTools.Commando.DependencyInjection.Ninject` nuget package.
+1. Include `ConsoleTools.Commando.Setup.Ninject` nuget package.
 
    It will automatically include the packages:
 
@@ -86,7 +86,7 @@ Regardless of the one you choose, the approach is similar. Read ahead.
 
 ## With Microsoft Dependency Injection
 
-1. Include `ConsoleTools.Commando.DependencyInjection.Microsoft` nuget package.
+1. Include `ConsoleTools.Commando.Setup.Microsoft` nuget package.
 
    It will automatically include the packages:
 
