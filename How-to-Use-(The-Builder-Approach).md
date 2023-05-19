@@ -8,9 +8,9 @@ Commando offers support for three dependency injection frameworks:
 
 Reference the nuget package corresponding to the dependency injection framework that you want to use.
 
-- `ConsoleTools.Commando.Builder.Autofac`
-- `ConsoleTools.Commando.Builder.Ninject`
-- `ConsoleTools.Commando.Builder.Microsoft`
+- `ConsoleTools.Commando.Setup.Autofac`
+- `ConsoleTools.Commando.Setup.Ninject`
+- `ConsoleTools.Commando.Setup.Microsoft`
 
 ## Step 2 - Build and run the `Application`.
 
