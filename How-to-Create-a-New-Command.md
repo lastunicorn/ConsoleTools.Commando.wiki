@@ -13,7 +13,6 @@ The `Command` attribute is optional and may provide additional information and c
 ## 1) Create a class
 
 - Implement the `ICommand` interface.
-
   ```c#
 internal class ReadCommand : ICommand
 {
