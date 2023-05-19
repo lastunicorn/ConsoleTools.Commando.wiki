@@ -1,7 +1,15 @@
 As an example you may look into the existing startup components:
 
-- `ConsoleTools.Commando.Autofac.DependencyInjection`
-- `ConsoleTools.Commando.Ninject.DependencyInjection` 
+- `ConsoleTools.Commando.Setup.Autofac`
+- `ConsoleTools.Commando.Setup.Ninject`
+- `ConsoleTools.Commando.Setup.Microsoft`
+
+# Builder Approach
+
+This is the suggested way of setup starting with v2.0.0.
+TBD
+
+# Dependency Injection approach
 
 ## Create an extension method
 
